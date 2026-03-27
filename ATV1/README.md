@@ -1,0 +1,1 @@
+bunda espero que lucas melhore esse MD XD
